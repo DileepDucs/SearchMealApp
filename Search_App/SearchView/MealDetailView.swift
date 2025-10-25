@@ -33,6 +33,6 @@ struct MealDetailView: View {
                     .font(.body)
             }.padding()
         }.navigationTitle("Meal Details")
-            .navigationBarTitleDisplayMode(.inline)
+            .navigationBarTitleDisplayMode(.automatic)
     }
 }
