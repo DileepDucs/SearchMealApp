@@ -9,7 +9,6 @@ import Foundation
 
 @MainActor
 class SearchViewModel: ObservableObject {
-    @Published var searchItem: SearchItem?
     @Published var meals: [Meal] = []
     
     func fetchItem( with query: String) async {
